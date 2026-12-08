@@ -36,5 +36,6 @@ Free Claude Code skills from [snoozey](https://snoozeyai.com). Each one lives in
 - [snoozey-reel-copy](https://github.com/lukedlsantos/snoozey-reel-copy): copy any video's editing style into a style card and a new clip.
 - [reanimate-snoozey](https://github.com/lukedlsantos/reanimate-snoozey): rebuild any website animation frame by frame and check it moves the same.
 - [snoozey-humanizer](https://github.com/lukedlsantos/snoozey-humanizer): rewrite AI-sounding text so it reads like the writer.
+- [snoozey-ooga-booga](https://github.com/lukedlsantos/snoozey-ooga-booga): make anything so simple anyone gets it, with a one-page picture.
 
-All MIT licensed. Credits are in each repo's NOTICE.md.
+All MIT licensed.
