@@ -29,6 +29,7 @@ Free Claude Code skills from [snoozey](https://snoozeyai.com). Each one lives in
 ## Video and sales
 
 - [snoozey-capcut-editor](https://github.com/lukedlsantos/snoozey-capcut-editor): Edit vertical videos by changing CapCut project files, so every cut and caption stays editable.
+- [snoozey-job-post-to-video-pitch](https://github.com/lukedlsantos/snoozey-job-post-to-video-pitch): Paste a job post, get a two-minute video pitch script with screen cues, a timer and the application message.
 - [snoozey-gtm](https://github.com/lukedlsantos/snoozey-gtm): A free go-to-market analysis from a company's website: segments, offers, cold emails, lead-list plan.
 
 ## Also from snoozey
